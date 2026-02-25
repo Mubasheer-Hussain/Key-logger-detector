@@ -1,0 +1,37 @@
+{
+  "malware_process_names": [
+    "keylogger", "spyware", "trojan", "ratty", "njrat", "darkcomet",
+    "blackshades", "poison ivy", "spynote", "ardamax", "refog",
+    "actual keylogger", "revealer keylogger", "perfect keylogger",
+    "elite keylogger", "ghost keylogger", "spy keylogger", "hook",
+    "kgb spy", "winspy", "remcos", "asyncrat", "luminosity link",
+    "hawkeye", "agent tesla", "lokibot", "formbook", "azorult",
+    "raccoon", "redline", "vidar", "mars stealer", "snake keylogger"
+  ],
+  "suspicious_keywords": [
+    "keylog", "hookkey", "keystroke", "inputcap", "kbhook",
+    "mousespy", "clipboard", "screenspy", "winhook", "spy",
+    "logger", "recorder", "stealer", "rat_", "backdoor",
+    "grabber", "dump_keys", "logkeys", "capkey"
+  ],
+  "known_malicious_startup_keys": [
+    "svchost32", "winsvchost", "explorer32", "rundll64",
+    "regsrv32", "svhost", "csrss32", "lsass32", "spoolsrv",
+    "taskhost32", "update_helper", "sys_helper", "winupdater"
+  ],
+  "suspicious_exts": [".dat", ".tmp", ".log", ".kl"],
+  "suspicious_log_patterns": [
+    "keylog", "keys_", "captured_", "strokes", "capture"
+  ],
+  "high_risk_ports": [1337, 4444, 5555, 6666, 7777, 8888, 9999,
+    1177, 2222, 3333, 31337, 12345, 54321, 65000, 55553],
+  "threat_levels": {
+    "hook_detected": "HIGH",
+    "suspicious_name": "MEDIUM",
+    "suspicious_file_write": "MEDIUM",
+    "suspicious_network": "HIGH",
+    "startup_persistence": "HIGH",
+    "clipboard_access": "MEDIUM",
+    "hidden_window": "MEDIUM"
+  }
+}
